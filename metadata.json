@@ -1,0 +1,5 @@
+{
+  "name": "AutoCut AI Director",
+  "description": "一个智能视频制作流程可视化工具，使用 Gemini 根据识别出的素材指导和编辑视频序列。",
+  "requestFramePermissions": []
+}
